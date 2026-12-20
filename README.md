@@ -58,10 +58,10 @@
 <div align="center">
 
 <a href="https://github.com/Sxuan-Coder">
-  <img height="168" src="https://raw.githubusercontent.com/Sxuan-Coder/Sxuan-Coder/main/profile/stats.svg" alt="GitHub stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=ninjaroot-509&show_icons=true&hide_border=true&bg_color=00000000&title_color=7954D1&text_color=64748B&icon_color=7954D1" alt="GitHub stats" />
 </a>
 <a href="https://github.com/Sxuan-Coder?tab=repositories">
-  <img height="168" src="https://raw.githubusercontent.com/Sxuan-Coder/Sxuan-Coder/main/profile/top-langs.svg" alt="Top languages" />
+  <img height="168" src="[https://raw.githubusercontent.com/Sxuan-Coder/Sxuan-Coder/main/profile/top-langs.svg](https://github-readme-stats.vercel.app/api/top-langs/?username=ninjaroot-509&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=7954D1&text_color=64748B)" alt="Top languages" />
 </a>
 
 </div>
