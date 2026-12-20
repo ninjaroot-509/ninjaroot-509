@@ -55,6 +55,17 @@
 
 ## 📊 GitHub Pulse
 
+<div align="center">
+
+<a href="https://github.com/Sxuan-Coder">
+  <img height="168" src="https://raw.githubusercontent.com/Sxuan-Coder/Sxuan-Coder/main/profile/stats.svg" alt="GitHub stats" />
+</a>
+<a href="https://github.com/Sxuan-Coder?tab=repositories">
+  <img height="168" src="https://raw.githubusercontent.com/Sxuan-Coder/Sxuan-Coder/main/profile/top-langs.svg" alt="Top languages" />
+</a>
+
+</div>
+
 <p align="center">
   <img src="https://github-readme-streak-stats-pa.vercel.app?user=ninjaroot-509&theme=radical&hide_border=true" height="175" alt="Streak"/>
   <img src="https://github-readme-stats.vercel.app/api?username=ninjaroot-509&show_icons=true&theme=radical&include_all_commits=true&hide_border=true" height="175" alt="Stats"/>
