@@ -54,7 +54,7 @@
 ---
 
 ## 📊 GitHub Pulse
-<p class="center">
+<p align="center">
   <a href="https://github.com/ninjaroot-509">
     <img height="168" src="https://github-readme-stats.vercel.app/api?username=ninjaroot-509&show_icons=true&hide_border=true&bg_color=00000000&title_color=7954D1&text_color=64748B&icon_color=7954D1" alt="GitHub stats" />
   </a>
