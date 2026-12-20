@@ -48,7 +48,7 @@
 ## 🏆 Achievements & Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=ninjaroot-509&theme=flat&no-frame=true&column=6" alt="trophies"/>
+  <img src="https://gitshine.com/trophy?username=ninjaroot-509&theme=flat&no-frame=true&column=6" alt="trophies"/>
 </p>
 
 ---
