@@ -57,23 +57,14 @@
 
 <div align="center">
 
-<a href="https://github.com/Sxuan-Coder">
+<a href="https://github.com/ninjaroot-509">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=ninjaroot-509&show_icons=true&hide_border=true&bg_color=00000000&title_color=7954D1&text_color=64748B&icon_color=7954D1" alt="GitHub stats" />
 </a>
-<a href="https://github.com/Sxuan-Coder?tab=repositories">
+<a href="https://github.com/ninjaroot-509?tab=repositories">
   <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninjaroot-509&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=7954D1&text_color=64748B" alt="Top languages" />
 </a>
 
 </div>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-pa.vercel.app?user=ninjaroot-509&theme=radical&hide_border=true" height="175" alt="Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=ninjaroot-509&show_icons=true&theme=radical&include_all_commits=true&hide_border=true" height="175" alt="Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninjaroot-509&layout=compact&theme=radical&hide_border=true" height="160" alt="Top Langs"/>
-</p>
 
 ---
 
