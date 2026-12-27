@@ -1,0 +1,42 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify portfolio destinations
+        run: |
+          python - <<'PYTHON'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class Portfolio(HTMLParser):
+              link = None
+              found = False
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      self.link = dict(attrs).get('href')
+                  if tag == 'img' and dict(attrs).get('alt') == 'Portfolio':
+                      assert self.link == 'https://n1n24.dev'
+                      self.found = True
+              def handle_endtag(self, tag):
+                  if tag == 'a':
+                      self.link = None
+          page = Portfolio()
+          page.feed(Path("README.md").read_text())
+          assert page.found
+          PYTHON

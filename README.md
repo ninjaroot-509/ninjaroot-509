@@ -80,7 +80,7 @@
   <a href="https://twitter.com/ninjaroot509">
     <img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white">
   </a>
-  <a href="https://n1n24.netlify.app">
+  <a href="https://n1n24.dev">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
   <a href="https://github.com/ninjaroot-509">
